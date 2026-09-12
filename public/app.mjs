@@ -1,0 +1,7 @@
+import {$,api,connect,safe,download,coordinates} from './common.mjs';let current='';
+function show(r){current=r.config;$('config').textContent=current;const p=r.profile;for(const k of ['host','app','fps','bitrate'])$(k).value=p[k];$('mouse').value=p.mouse_mode;$('size').value=`${p.width},${p.height}`;}
+connect(async()=>show(await api('/api/profile')));
+$('save').onclick=safe(async()=>{const [width,height]=$('size').value.split(',').map(Number);show(await api('/api/profile',{host:$('host').value,app:$('app').value,width,height,fps:Number($('fps').value),bitrate:Number($('bitrate').value),mouse_mode:$('mouse').value}));});
+$('download').onclick=safe(()=>{if(!current)throw new Error('先に接続・生成してください');download('moonlight.conf',current,'text/plain');});
+const c=$('pad'),g=c.getContext('2d');function draw(x=427,y=240){g.fillStyle='#0d2033';g.fillRect(0,0,854,480);g.strokeStyle='#76bca4';for(let a=0;a<854;a+=85){g.beginPath();g.moveTo(a,0);g.lineTo(a,480);g.stroke();}g.fillStyle='#f4d384';g.fillRect(x-8,y-8,16,16);}draw();c.onpointerdown=safe(async e=>{const p=coordinates(e,c);draw(p.x*854,p.y*480);$('pointer').textContent=JSON.stringify(await api('/api/pointer',p),null,2);});
+$('measure').onclick=safe(async()=>{$('measure').disabled=true;try{const samples=[];for(let i=0;i<20;i++){const t=performance.now();await api('/api/ping',{});samples.push(performance.now()-t);}const r=await api('/api/summary',{samples});$('metrics').textContent=JSON.stringify(r,null,2);}finally{$('measure').disabled=false;}});
