@@ -1,0 +1,32 @@
+{
+  "date": "2026-09-12",
+  "environment": {
+    "os": "macOS 26.6.2",
+    "architecture": "arm64",
+    "node": "v26.0.0",
+    "python": "3.14.5",
+    "clang": "Apple clang 21.0.0"
+  },
+  "project": "wiiu-desktop",
+  "checks": [
+    {
+      "layer": "node",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "tests/http.test.mjs",
+        "tests/model.test.mjs"
+      ],
+      "exit_code": 0,
+      "tests": 10,
+      "log": "local-baseline-node.txt"
+    }
+  ],
+  "browser_e2e": "NOT_RUN",
+  "hardware": "NOT_RUN",
+  "actual_llm": "NOT_APPLICABLE",
+  "browser_cli_help": "PASS",
+  "wiiu_target_build": "NOT_APPLICABLE",
+  "notes": "Wii U・GamePad・TV、既存homebrew起動方式、Sunshine/Moonlight、同一LANの実環境を確認してから映像と実タッチを検証する。"
+}

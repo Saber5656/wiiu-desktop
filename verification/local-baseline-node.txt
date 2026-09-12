@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: HTTP: APIはBearer認証必須
+ok 1 - HTTP: APIはBearer認証必須
+  ---
+  duration_ms: 129.292334
+  type: 'test'
+  ...
+# Subtest: HTTP: 異なるOriginは拒否
+ok 2 - HTTP: 異なるOriginは拒否
+  ---
+  duration_ms: 5.317292
+  type: 'test'
+  ...
+# Subtest: HTTP: JSON型、サイズ、MIMEを検証
+ok 3 - HTTP: JSON型、サイズ、MIMEを検証
+  ---
+  duration_ms: 8.596291
+  type: 'test'
+  ...
+# Subtest: HTTP: 静的UIとCSP、未定義API
+ok 4 - HTTP: 静的UIとCSP、未定義API
+  ---
+  duration_ms: 3.999708
+  type: 'test'
+  ...
+# Subtest: profile: 初期構成と設定生成
+ok 5 - profile: 初期構成と設定生成
+  ---
+  duration_ms: 2.742667
+  type: 'test'
+  ...
+# Subtest: profile: 設定インジェクションと不正アドレスを拒否
+ok 6 - profile: 設定インジェクションと不正アドレスを拒否
+  ---
+  duration_ms: 14.704208
+  type: 'test'
+  ...
+# Subtest: profile: 解像度と数値境界
+ok 7 - profile: 解像度と数値境界
+  ---
+  duration_ms: 0.141292
+  type: 'test'
+  ...
+# Subtest: pointer: 両端・中点・不正値
+ok 8 - pointer: 両端・中点・不正値
+  ---
+  duration_ms: 0.086875
+  type: 'test'
+  ...
+# Subtest: summary: 空、中央値、p95
+ok 9 - summary: 空、中央値、p95
+  ---
+  duration_ms: 0.113834
+  type: 'test'
+  ...
+# Subtest: API: profile POST→GET round trip
+ok 10 - API: profile POST→GET round trip
+  ---
+  duration_ms: 165.168417
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 479.426459

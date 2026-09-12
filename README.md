@@ -1,4 +1,6 @@
-# 01 · Wii U本体経由のPCデスクトップ・シンクライアント
+# Wii U本体経由のPCデスクトップ・シンクライアント
+
+ローカル管理名：`wiiu-desktop`。取り込み元・復元用コミットは[ORIGIN.json](ORIGIN.json)、現在の検証結果は[LOCAL_RESULTS.md](LOCAL_RESULTS.md)を参照。
 
 作成日: 2026-09-12 / 対象: Saberの所有機器 / 状態: **実機MVP未検証**
 

@@ -1,0 +1,10 @@
+{
+  "archive": "01-wiiu-desktop.zip",
+  "archive_sha256": "8cb8448745d7bee1e30a6b0eb12b0eacdda90e68d0218c0820df50ccdc1a93d2",
+  "original_root": "01-wiiu-desktop",
+  "directory": "wiiu-desktop",
+  "import_date": "2026-09-12",
+  "original_import_commit": "6924e794b8d06d2d3f1a616970ff05518464bd14",
+  "original_file_count": 30,
+  "original_file_bytes_verified": true
+}
