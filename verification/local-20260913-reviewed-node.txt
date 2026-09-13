@@ -1,0 +1,23 @@
+
+> wiiu-desktop@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ HTTP: APIはBearer認証必須 (31.066208ms)
+✔ HTTP: 異なるOriginは拒否 (22.178333ms)
+✔ HTTP: JSON型、サイズ、MIMEを検証 (28.294625ms)
+✔ HTTP: 静的UIとCSP、未定義API (6.576292ms)
+✔ profile: 初期構成と設定生成 (2.176041ms)
+✔ config: Moonlight-WiiU上流のキー名(address)と一致する(commit 760e776193f942b7d407028a8389a4f30a9331f2) (0.172709ms)
+✔ profile: 設定インジェクションと不正アドレスを拒否 (0.967125ms)
+✔ profile: 解像度と数値境界 (0.221584ms)
+✔ pointer: 両端・中点・不正値 (0.116958ms)
+✔ summary: 空、中央値、p95 (0.136083ms)
+✔ API: profile POST→GET round trip (64.066166ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 491.018541

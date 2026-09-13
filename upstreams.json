@@ -4,14 +4,19 @@
     {
       "name": "Moonlight-WiiU",
       "url": "https://github.com/GaryOderNichts/moonlight-wiiu",
-      "commit": null,
+      "commit": "760e776193f942b7d407028a8389a4f30a9331f2",
+      "commitDate": "2026-02-14T23:22:38Z",
+      "fetchedFiles": ["moonlight.conf", "src/config.c"],
+      "fetchedDate": "2026-09-13",
       "vendored": false,
-      "buildVerified": false
+      "buildVerified": false,
+      "note": "src/config.c:config_file_parse()を読み取り、生成した設定のキー名(address/mouse_mode等)がパーサーの認識キーと一致するかを照合した。本体はビルド/導入していない。"
     },
     {
       "name": "moonlight.conf",
       "url": "https://github.com/GaryOderNichts/moonlight-wiiu/blob/master/moonlight.conf",
-      "commit": null,
+      "commit": "760e776193f942b7d407028a8389a4f30a9331f2",
+      "commitDate": "2026-02-14T23:22:38Z",
       "vendored": false,
       "buildVerified": false
     },

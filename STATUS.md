@@ -37,3 +37,12 @@ Codexは出荷時ログを残したまま、ローカルの実行結果を`LOCAL
 ## ローカル確認の追記（2026-09-12）
 
 番号を外した独立リポジトリへ取り込み、既存のローカルテストを実行して合格。出荷時記録は維持した。詳細は[LOCAL_RESULTS.md](LOCAL_RESULTS.md)と[機械可読な結果](verification/local-summary.json)。ブラウザE2E・実機はNOT_RUN。
+
+## ローカル確認の追記（2026-09-13）
+
+上流`GaryOderNichts/moonlight-wiiu`（commit `760e776193f942b7d407028a8389a4f30a9331f2`）の`moonlight.conf`サンプルと`src/config.c`の`config_file_parse()`を取得・照合し、本ツールが生成する設定のIPキー名が`host`（上流パーサー未対応・黙って無視される）だった不一致をTDDで発見・修正し`address`へ変更した。他キー（`app`/`width`/`height`/`fps`/`bitrate`/`mouse_mode`）は上流の`long_options[]`と一致を確認済み。`npm test`は11件中11件PASS（既存10件＋回帰防止テスト1件）。詳細は[LOCAL_RESULTS.md](LOCAL_RESULTS.md)。Sunshine導入・実機ペアリング・実タッチ検証は引き続きNOT_RUN（対象ハード未接続、かつ本作業ではSunshineのインストール/ペアリングを対象外とした）。
+
+
+## 今回の最終到達点（2026-09-13）
+
+Node 11件PASS。今回はPCの自動検証・資料照合まで。Wii U/GamePad/XD-Y4800を使った実機動作はNOT_RUN。詳細と最終ログはLOCAL_RESULTS.md。
